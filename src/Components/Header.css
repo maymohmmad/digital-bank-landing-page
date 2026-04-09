@@ -1,0 +1,83 @@
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: white;
+  position: relative;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  font-family: Arial, sans-serif;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+  color: black;
+}
+
+.menu {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.menu li {
+  cursor: pointer;
+  color: #939191;
+
+}
+.menu li:hover{
+color: #0a0808;
+border-bottom: 3px solid var(--Green-500);
+
+}
+
+.btn-invite {
+  background: linear-gradient(90deg, #34D399, #06B6D4);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hamburger {
+display: none;
+  cursor: pointer;
+  font-size: 24px;
+}
+
+.mobile-menu {
+  position: absolute;
+  top:10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: white;
+  width: 250px;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+;}
+
+.mobile-menu .mobile-ul li {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  
+}
+
+@media screen and (max-width: 768px) {
+  .menu,
+  .btn-invite {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  
+
+ 
+}

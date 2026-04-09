@@ -1,0 +1,51 @@
+.footer{
+    background-color: var(--Blue-950);
+    padding: 15px;
+    display: flex;
+  justify-content: space-between;
+
+}
+ul{
+      list-style: none;
+
+}
+.contect{
+    margin-left: 20px;
+    padding: 10px;
+    
+}
+.contect ul{
+    margin-top: 20px;
+}
+
+.nav ul{
+    display: block;
+      list-style: none;
+
+    
+}
+.nav ul li{
+    color: var(--White);
+    padding: 10px;
+    
+}
+.nav ul li:hover{
+    color: var(--Cyan-400);
+    
+}
+.btnall{
+    margin-right: 20px;  
+}
+.btnall p{
+    margin-top: 10px;
+}
+
+
+
+@media(max-width:768px){
+    .footer{
+        display: block;
+        justify-items: center;
+        text-align: center;
+    }
+}

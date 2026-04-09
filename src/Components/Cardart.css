@@ -1,0 +1,8 @@
+.contianerart{
+     margin: 5% 0 0 5%;
+}
+
+.card .title:hover{
+    color:var(--Green-100);
+    cursor: pointer;
+}

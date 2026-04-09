@@ -1,0 +1,15 @@
+
+button {
+  background: linear-gradient(90deg, #34D399, #06B6D4);
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-weight: bold;
+}
+button:hover{
+      background: linear-gradient(90deg, #65dcb0, #5ac6d9);
+
+} 
+

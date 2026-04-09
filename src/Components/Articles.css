@@ -1,0 +1,12 @@
+.artcard{
+    display: flex;
+gap: 20px;
+}
+@media(max-width:768px){
+    .artcard{
+        display: block;
+    }
+    .contianerart{
+        text-align: center;
+justify-items: center;    }
+}

@@ -1,0 +1,104 @@
+.contianermain{
+ display: flex;
+  
+  padding: 60px 80px;
+  position: relative;
+  overflow: hidden;
+}
+.leftside{
+    padding: 15px;
+     flex: 1;
+    margin-top:100px;
+    
+}
+h1 , h2{
+    color: var(--Blue-950);
+    font-size: 70px;
+}
+p{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: var(--Gray-600);
+     
+}
+.paragmain{
+   max-width:  450px;
+}
+
+
+.hero-image {
+  flex: 1;
+  position: relative;
+}
+
+/* الخلفية */
+.bg-shape {
+  position: absolute;
+  top: -100px;
+  right: -250px;
+  width: 900px;
+  z-index: 1;
+}
+
+
+/* الموبايلات */
+.phones {
+  position: relative;
+  width: 700px;
+  right: -200px;
+  bottom: 80px;
+  margin-top: -120px; /* تدخل تحت navbar */
+  margin-left:250px;
+  z-index: 2;
+  
+}
+.mobilebg{
+display: none;
+}
+
+
+
+
+@media(max-width:768px){
+  .contianermain{
+  
+     flex-direction: column-reverse;
+  text-align:center;
+  }
+  
+
+
+.leftside{
+    margin-top: 1px;
+}
+
+.hero{
+  flex-direction: column-reverse;
+  text-align:center;
+}
+.mobilebg{
+display: block;
+  position: absolute;
+  top: -190px;
+  left: -150px;
+  width: 600px;
+  z-index: 1;  
+ 
+}
+
+.phones{
+  width: 500px;
+  right: 300px;
+  margin-top: -150px; /* تدخل تحت navbar */
+}
+
+.bg-shape {
+    display: none;
+}
+
+h1 , h2{
+    font-size: 40px;
+}
+
+
+}
